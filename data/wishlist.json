@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:16:16+01:00",
+ "generated_at": "2026-11-29T16:18:43+01:00",
  "currency": "EUR",
  "price_definition": "price_final_eur è un solo prezzo Near Mint in lingua target (ITA, JP solo per Togepi), non gradato, spedizione esclusa. Il prezzo è price.cents/100, già con la fee di CardTrader. Default: minimo Zero (price_ctz_eur). Si usa il minimo CardTrader normale (price_ct_eur) se non c'è nessuno Zero, oppure se lo Zero costa più del 20% del normale (price_ctz_eur > price_ct_eur * 1.20). Se mancano entrambi, si usa price_cm_eur da Cardmarket. price_final_source vale ctz, ct o cm. buy_price_eur è uguale a price_final_eur. Se non c'è un Near Mint non gradato (Zero, poi CardTrader, poi Cardmarket), si usa la condizione migliore tra SP, MP, PL e PO: il minimo CardTrader di quella condizione, altrimenti niente. price_condition vale NM, SP, MP, PL o PO. Un annuncio gradato si ignora. Un annuncio che costa più di 10 volte il successivo, o almeno 10.000 € quando ne esiste uno più basso, si ignora.",
  "summary": {
@@ -58,7 +58,7 @@
    "price_condition": "NM",
    "tier": "C: >150€",
    "release_year": 2025,
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 1
   },
   {
@@ -163,7 +163,7 @@
    "buy_price_eur": 900.64,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 2
   },
   {
@@ -267,7 +267,7 @@
    "buy_price_eur": 700.57,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 3
   },
   {
@@ -302,7 +302,7 @@
    "price_condition": "NM",
    "tier": "C: >150€",
    "release_year": 2025,
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 4
   },
   {
@@ -397,7 +397,7 @@
    "buy_price_eur": 570.06,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 5
   },
   {
@@ -502,7 +502,7 @@
    "buy_price_eur": 540.64,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 6
   },
   {
@@ -607,7 +607,7 @@
    "buy_price_eur": 470.64,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 7
   },
   {
@@ -702,7 +702,7 @@
    "buy_price_eur": 456.92,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 8
   },
   {
@@ -767,7 +767,7 @@
    "buy_price_eur": 400.64,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 9
   },
   {
@@ -872,7 +872,7 @@
    "buy_price_eur": 373.63,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 10
   },
   {
@@ -967,7 +967,7 @@
    "buy_price_eur": 340.57,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 11
   },
   {
@@ -1072,7 +1072,7 @@
    "buy_price_eur": 300.64,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 12
   },
   {
@@ -1180,7 +1180,7 @@
    "buy_price_eur": 275.53,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 13
   },
   {
@@ -1265,7 +1265,7 @@
    "buy_price_eur": 200.64,
    "buy_price_source": "ct",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 14
   },
   {
@@ -1373,7 +1373,7 @@
    "buy_price_eur": 184.59,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 15
   },
   {
@@ -1478,7 +1478,7 @@
    "buy_price_eur": 164.24,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 16
   },
   {
@@ -1583,7 +1583,7 @@
    "buy_price_eur": 163.88,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 17
   },
   {
@@ -1678,7 +1678,7 @@
    "buy_price_eur": 160.63,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 18
   },
   {
@@ -1786,7 +1786,7 @@
    "buy_price_eur": 160.48,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 19
   },
   {
@@ -1843,7 +1843,7 @@
    "buy_price_eur": 159.64,
    "buy_price_source": "ctz",
    "tier": "C: >150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 20
   },
   {
@@ -1900,7 +1900,7 @@
    "buy_price_eur": 140.64,
    "buy_price_source": "ct",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 21
   },
   {
@@ -2005,7 +2005,7 @@
    "buy_price_eur": 139.89,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 22
   },
   {
@@ -2061,7 +2061,7 @@
    "buy_price_eur": 130.64,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 23
   },
   {
@@ -2166,7 +2166,7 @@
    "buy_price_eur": 119.53,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 24
   },
   {
@@ -2271,7 +2271,7 @@
    "buy_price_eur": 109.13,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 25
   },
   {
@@ -2376,7 +2376,7 @@
    "buy_price_eur": 105.64,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 26
   },
   {
@@ -2433,7 +2433,7 @@
    "buy_price_eur": 103.63,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 27
   },
   {
@@ -2541,7 +2541,7 @@
    "buy_price_eur": 100.61,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 28
   },
   {
@@ -2598,7 +2598,7 @@
    "buy_price_eur": 100.59,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 29
   },
   {
@@ -2703,7 +2703,7 @@
    "buy_price_eur": 100.13,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 30
   },
   {
@@ -2808,7 +2808,7 @@
    "buy_price_eur": 99.01,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 31
   },
   {
@@ -2913,7 +2913,7 @@
    "buy_price_eur": 97.55,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 32
   },
   {
@@ -3021,7 +3021,7 @@
    "buy_price_eur": 96.26,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 33
   },
   {
@@ -3126,7 +3126,7 @@
    "buy_price_eur": 94.63,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 34
   },
   {
@@ -3231,7 +3231,7 @@
    "buy_price_eur": 89.63,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 35
   },
   {
@@ -3336,7 +3336,7 @@
    "buy_price_eur": 86.43,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 36
   },
   {
@@ -3441,7 +3441,7 @@
    "buy_price_eur": 84.52,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 37
   },
   {
@@ -3546,7 +3546,7 @@
    "buy_price_eur": 80.64,
    "buy_price_source": "ct",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 38
   },
   {
@@ -3654,7 +3654,7 @@
    "buy_price_eur": 80.53,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 39
   },
   {
@@ -3711,7 +3711,7 @@
    "buy_price_eur": 78.61,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 40
   },
   {
@@ -3816,7 +3816,7 @@
    "buy_price_eur": 78.54,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 41
   },
   {
@@ -3921,7 +3921,7 @@
    "buy_price_eur": 75.64,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 42
   },
   {
@@ -4027,7 +4027,7 @@
    "buy_price_eur": 71.27,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 43
   },
   {
@@ -4132,7 +4132,7 @@
    "buy_price_eur": 70.64,
    "buy_price_source": "ct",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 44
   },
   {
@@ -4189,7 +4189,7 @@
    "buy_price_eur": 68.69,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 45
   },
   {
@@ -4294,7 +4294,7 @@
    "buy_price_eur": 65.0,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 46
   },
   {
@@ -4418,7 +4418,7 @@
    "buy_price_eur": 56.1,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 47
   },
   {
@@ -4523,7 +4523,7 @@
    "buy_price_eur": 52.57,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 48
   },
   {
@@ -4628,7 +4628,7 @@
    "buy_price_eur": 52.13,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 49
   },
   {
@@ -4732,7 +4732,7 @@
    "buy_price_eur": 50.62,
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 50
   },
   {
@@ -4837,7 +4837,7 @@
    "buy_price_eur": 48.61,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 51
   },
   {
@@ -4942,7 +4942,7 @@
    "buy_price_eur": 45.47,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 52
   },
   {
@@ -4999,7 +4999,7 @@
    "buy_price_eur": 45.16,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 53
   },
   {
@@ -5104,7 +5104,7 @@
    "buy_price_eur": 40.5,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 54
   },
   {
@@ -5161,7 +5161,7 @@
    "buy_price_eur": 39.42,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 55
   },
   {
@@ -5266,7 +5266,7 @@
    "buy_price_eur": 38.51,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 56
   },
   {
@@ -5371,7 +5371,7 @@
    "buy_price_eur": 38.02,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 57
   },
   {
@@ -5476,7 +5476,7 @@
    "buy_price_eur": 37.06,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 58
   },
   {
@@ -5533,7 +5533,7 @@
    "buy_price_eur": 35.29,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 59
   },
   {
@@ -5638,7 +5638,7 @@
    "buy_price_eur": 25.19,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 60
   },
   {
@@ -5743,7 +5743,7 @@
    "buy_price_eur": 24.3,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 61
   },
   {
@@ -5848,7 +5848,7 @@
    "buy_price_eur": 24.11,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 62
   },
   {
@@ -5905,7 +5905,7 @@
    "buy_price_eur": 22.9,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 63
   },
   {
@@ -6010,7 +6010,7 @@
    "buy_price_eur": 21.68,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 64
   },
   {
@@ -6115,7 +6115,7 @@
    "buy_price_eur": 20.22,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 65
   },
   {
@@ -6172,7 +6172,7 @@
    "buy_price_eur": 18.17,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 66
   },
   {
@@ -6229,7 +6229,7 @@
    "buy_price_eur": 14.08,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 67
   },
   {
@@ -6334,7 +6334,7 @@
    "buy_price_eur": 9.13,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 68
   },
   {
@@ -6391,7 +6391,7 @@
    "buy_price_eur": 7.95,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 69
   },
   {
@@ -6496,7 +6496,7 @@
    "buy_price_eur": 7.13,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 70
   },
   {
@@ -6553,7 +6553,7 @@
    "buy_price_eur": 7.13,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 71
   },
   {
@@ -6610,7 +6610,7 @@
    "buy_price_eur": 4.11,
    "buy_price_source": "ct",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 72
   },
   {
@@ -6667,7 +6667,7 @@
    "buy_price_eur": 2.9,
    "buy_price_source": "ct",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 73
   },
   {
@@ -6724,7 +6724,7 @@
    "buy_price_eur": 1.74,
    "buy_price_source": "ctz",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 74
   },
   {
@@ -6829,7 +6829,7 @@
    "buy_price_eur": 0.19,
    "buy_price_source": "ct",
    "tier": "A: <50€",
-   "last_updated": "2026-11-28T16:16:16+01:00",
+   "last_updated": "2026-11-29T16:18:43+01:00",
    "rank_by_price": 75
   }
  ]

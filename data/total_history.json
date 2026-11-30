@@ -2,7 +2,7 @@
  "reconstruction": true,
  "real_from": "2026-11-10",
  "max_from": "2026-11-14",
- "cards_total": 75,
+ "cards_total": 74,
  "discarded_cm_points": 66,
  "note": "Fino al giorno prima degli snapshot reali il totale è ricostruito: minimo CardTrader NM di TCGNotify, altrimenti Cardmarket se non supera 3 volte la mediana CardTrader della carta, altrimenti l'ultimo prezzo entro 7 giorni. Dal 2026-11-10 si usa price_final degli snapshot.",
  "events": [
@@ -6218,9 +6218,9 @@
   },
   {
    "date": "2026-11-30",
-   "total_eur": 12360.75,
-   "cards_priced": 75,
-   "cards_ct": 75,
+   "total_eur": 10560.75,
+   "cards_priced": 74,
+   "cards_ct": 74,
    "cards_cm": 0,
    "cards_carry": 0,
    "source": "snapshot"

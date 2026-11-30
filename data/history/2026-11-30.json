@@ -3,9 +3,9 @@
  "currency": "EUR",
  "price_definition": "price_final_eur è un solo prezzo Near Mint in lingua target (ITA, JP solo per Togepi), non gradato, spedizione esclusa. Il prezzo è price.cents/100, già con la fee di CardTrader. Default: minimo Zero (price_ctz_eur). Si usa il minimo CardTrader normale (price_ct_eur) se non c'è nessuno Zero, oppure se lo Zero costa più del 20% del normale (price_ctz_eur > price_ct_eur * 1.20). Se mancano entrambi, si usa price_cm_eur da Cardmarket. price_final_source vale ctz, ct o cm. buy_price_eur è uguale a price_final_eur. Se non c'è un Near Mint non gradato (Zero, poi CardTrader, poi Cardmarket), si usa la condizione migliore tra SP, MP, PL e PO: il minimo CardTrader di quella condizione, altrimenti niente. price_condition vale NM, SP, MP, PL o PO. Un annuncio gradato si ignora. Un annuncio che costa più di 10 volte il successivo, o almeno 10.000 € quando ne esiste uno più basso, si ignora.",
  "summary": {
-  "cards": 75,
-  "priced": 75,
-  "total_eur": 12360.75,
+  "cards": 74,
+  "priced": 74,
+  "total_eur": 10560.75,
   "zero_priced": 73,
   "zero_total_eur": 9986.3,
   "ctz_priced": 73,
@@ -20,47 +20,12 @@
   "tiers": {
    "A: <50€": 24,
    "B: 50-150€": 31,
-   "C: >150€": 20,
+   "C: >150€": 19,
    "n/d": 0
   }
  },
  "zero_definition": "zero_total_eur somma solo i minimi Near Mint in lingua target dei venditori CardTrader Zero. Una carta senza copia Zero non entra in quel totale, ma resta in total_eur se ha un minimo CardTrader.",
  "cards": [
-  {
-   "id": "p15-4",
-   "order": 75,
-   "page": 9,
-   "position": 3,
-   "name": "Pikachu",
-   "set": "151C",
-   "set_code": "151C",
-   "number": "172",
-   "set_total": "151",
-   "rarity": "Art Rare",
-   "target_language": "zh-CN",
-   "language": "zh-CN",
-   "italian_edition_exists": false,
-   "confidence": "alta",
-   "notes": "Cinese semplificato, set 151C (收集啦151 / Collect 151), 172/151 Art Rare, illustrazione di Oswaldo KATO: Gengar dietro Pikachu, onda 惊 (Scare) del 18 luglio 2025. Non è il Pikachu inglese 173/165 (p6-2). Nessun blueprint CardTrader. Prezzo di riferimento manuale del 26/11/2026, minimo osservato, non un listino CardTrader. Copia PSA 10. Richieste viste: Vinted 1800 EUR, eBay da circa 2256 EUR. Usato 1800 EUR.",
-   "cardtrader_blueprint_id": null,
-   "cardtrader_link": null,
-   "image_url": "https://img.cardcorpus.com/s1/960/8a48600584a24739ef9b527d74d89cbe.avif",
-   "graded": true,
-   "grader": "PSA",
-   "grade": 10,
-   "condition": "NM",
-   "condition_code": "NM",
-   "price_final_eur": 1800,
-   "price_final_source": "manual_market_2026-11-26",
-   "buy_price_eur": 1800,
-   "buy_price_source": "manual_market_2026-11-26",
-   "price_source": "Riferimento manuale 26/11/2026, minimo osservato",
-   "price_condition": "NM",
-   "tier": "C: >150€",
-   "release_year": 2025,
-   "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 1
-  },
   {
    "id": "p1-5",
    "order": 5,
@@ -164,7 +129,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 2
+   "rank_by_price": 1
   },
   {
    "id": "p1-4",
@@ -268,7 +233,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 3
+   "rank_by_price": 2
   },
   {
    "id": "p15-3",
@@ -303,7 +268,7 @@
    "tier": "C: >150€",
    "release_year": 2025,
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 4
+   "rank_by_price": 3
   },
   {
    "id": "p6-8",
@@ -398,7 +363,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 5
+   "rank_by_price": 4
   },
   {
    "id": "p1-3",
@@ -503,7 +468,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 6
+   "rank_by_price": 5
   },
   {
    "id": "p1-6",
@@ -608,7 +573,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 7
+   "rank_by_price": 6
   },
   {
    "id": "p1-1",
@@ -703,7 +668,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 8
+   "rank_by_price": 7
   },
   {
    "id": "p1-7",
@@ -768,7 +733,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 9
+   "rank_by_price": 8
   },
   {
    "id": "p7-2",
@@ -873,7 +838,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 10
+   "rank_by_price": 9
   },
   {
    "id": "p1-2",
@@ -968,7 +933,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 11
+   "rank_by_price": 10
   },
   {
    "id": "p7-4",
@@ -1073,7 +1038,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 12
+   "rank_by_price": 11
   },
   {
    "id": "p7-7",
@@ -1181,7 +1146,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 13
+   "rank_by_price": 12
   },
   {
    "id": "p6-7",
@@ -1266,7 +1231,7 @@
    "buy_price_source": "ct",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 14
+   "rank_by_price": 13
   },
   {
    "id": "p7-9",
@@ -1374,7 +1339,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 15
+   "rank_by_price": 14
   },
   {
    "id": "p6-9",
@@ -1469,7 +1434,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 16
+   "rank_by_price": 15
   },
   {
    "id": "p4-9",
@@ -1574,7 +1539,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 17
+   "rank_by_price": 16
   },
   {
    "id": "p7-1",
@@ -1679,7 +1644,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 18
+   "rank_by_price": 17
   },
   {
    "id": "p8-5",
@@ -1736,7 +1701,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 19
+   "rank_by_price": 18
   },
   {
    "id": "p8-1",
@@ -1844,7 +1809,7 @@
    "buy_price_source": "ctz",
    "tier": "C: >150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 20
+   "rank_by_price": 19
   },
   {
    "id": "p14-5",
@@ -1901,7 +1866,7 @@
    "buy_price_source": "ct",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 21
+   "rank_by_price": 20
   },
   {
    "id": "p4-7",
@@ -2006,7 +1971,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 22
+   "rank_by_price": 21
   },
   {
    "id": "p9-9",
@@ -2062,7 +2027,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 23
+   "rank_by_price": 22
   },
   {
    "id": "p5-3",
@@ -2167,7 +2132,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 24
+   "rank_by_price": 23
   },
   {
    "id": "p3-3",
@@ -2272,7 +2237,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 25
+   "rank_by_price": 24
   },
   {
    "id": "p3-2",
@@ -2377,7 +2342,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 26
+   "rank_by_price": 25
   },
   {
    "id": "p8-9",
@@ -2434,7 +2399,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 27
+   "rank_by_price": 26
   },
   {
    "id": "p7-8",
@@ -2542,7 +2507,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 28
+   "rank_by_price": 27
   },
   {
    "id": "p5-5",
@@ -2647,7 +2612,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 29
+   "rank_by_price": 28
   },
   {
    "id": "p9-2",
@@ -2704,7 +2669,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 30
+   "rank_by_price": 29
   },
   {
    "id": "p5-4",
@@ -2809,7 +2774,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 31
+   "rank_by_price": 30
   },
   {
    "id": "p5-6",
@@ -2914,7 +2879,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 32
+   "rank_by_price": 31
   },
   {
    "id": "p2-9",
@@ -3019,7 +2984,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 33
+   "rank_by_price": 32
   },
   {
    "id": "p8-2",
@@ -3127,7 +3092,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 34
+   "rank_by_price": 33
   },
   {
    "id": "p2-1",
@@ -3232,7 +3197,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 35
+   "rank_by_price": 34
   },
   {
    "id": "p4-8",
@@ -3337,7 +3302,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 36
+   "rank_by_price": 35
   },
   {
    "id": "p5-7",
@@ -3442,7 +3407,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 37
+   "rank_by_price": 36
   },
   {
    "id": "p2-2",
@@ -3547,7 +3512,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 38
+   "rank_by_price": 37
   },
   {
    "id": "p6-1",
@@ -3652,7 +3617,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 39
+   "rank_by_price": 38
   },
   {
    "id": "p8-3",
@@ -3760,7 +3725,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 40
+   "rank_by_price": 39
   },
   {
    "id": "p7-5",
@@ -3865,7 +3830,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 41
+   "rank_by_price": 40
   },
   {
    "id": "p9-1",
@@ -3922,7 +3887,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 42
+   "rank_by_price": 41
   },
   {
    "id": "p6-4",
@@ -4027,7 +3992,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 43
+   "rank_by_price": 42
   },
   {
    "id": "p8-4",
@@ -4133,7 +4098,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 44
+   "rank_by_price": 43
   },
   {
    "id": "p3-1",
@@ -4238,7 +4203,7 @@
    "buy_price_source": "ct",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 45
+   "rank_by_price": 44
   },
   {
    "id": "p14-6",
@@ -4295,7 +4260,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 46
+   "rank_by_price": 45
   },
   {
    "id": "p2-3",
@@ -4400,7 +4365,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 47
+   "rank_by_price": 46
   },
   {
    "id": "p6-3",
@@ -4524,7 +4489,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 48
+   "rank_by_price": 47
   },
   {
    "id": "p5-9",
@@ -4629,7 +4594,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 49
+   "rank_by_price": 48
   },
   {
    "id": "p5-8",
@@ -4734,7 +4699,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 50
+   "rank_by_price": 49
   },
   {
    "id": "p6-2",
@@ -4838,7 +4803,7 @@
    "buy_price_source": "ctz",
    "tier": "B: 50-150€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 51
+   "rank_by_price": 50
   },
   {
    "id": "p7-3",
@@ -4943,7 +4908,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 52
+   "rank_by_price": 51
   },
   {
    "id": "p15-2",
@@ -5000,7 +4965,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 53
+   "rank_by_price": 52
   },
   {
    "id": "p1-8",
@@ -5105,7 +5070,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 54
+   "rank_by_price": 53
   },
   {
    "id": "p5-2",
@@ -5210,7 +5175,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 55
+   "rank_by_price": 54
   },
   {
    "id": "p8-6",
@@ -5267,7 +5232,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 56
+   "rank_by_price": 55
   },
   {
    "id": "p2-5",
@@ -5372,7 +5337,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 57
+   "rank_by_price": 56
   },
   {
    "id": "p2-4",
@@ -5477,7 +5442,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 58
+   "rank_by_price": 57
   },
   {
    "id": "p6-5",
@@ -5582,7 +5547,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 59
+   "rank_by_price": 58
   },
   {
    "id": "p14-2",
@@ -5639,7 +5604,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 60
+   "rank_by_price": 59
   },
   {
    "id": "p2-6",
@@ -5744,7 +5709,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 61
+   "rank_by_price": 60
   },
   {
    "id": "p1-9",
@@ -5849,7 +5814,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 62
+   "rank_by_price": 61
   },
   {
    "id": "p2-7",
@@ -5954,7 +5919,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 63
+   "rank_by_price": 62
   },
   {
    "id": "p14-7",
@@ -6011,7 +5976,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 64
+   "rank_by_price": 63
   },
   {
    "id": "p2-8",
@@ -6116,7 +6081,7 @@
    "buy_price_source": "ct",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 65
+   "rank_by_price": 64
   },
   {
    "id": "p6-6",
@@ -6221,7 +6186,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 66
+   "rank_by_price": 65
   },
   {
    "id": "p14-8",
@@ -6278,7 +6243,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 67
+   "rank_by_price": 66
   },
   {
    "id": "p8-7",
@@ -6335,7 +6300,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 68
+   "rank_by_price": 67
   },
   {
    "id": "p7-6",
@@ -6440,7 +6405,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 69
+   "rank_by_price": 68
   },
   {
    "id": "p14-9",
@@ -6497,7 +6462,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 70
+   "rank_by_price": 69
   },
   {
    "id": "p3-4",
@@ -6602,7 +6567,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 71
+   "rank_by_price": 70
   },
   {
    "id": "p14-3",
@@ -6659,7 +6624,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 72
+   "rank_by_price": 71
   },
   {
    "id": "p14-1",
@@ -6716,7 +6681,7 @@
    "buy_price_source": "ct",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 73
+   "rank_by_price": 72
   },
   {
    "id": "p14-4",
@@ -6773,7 +6738,7 @@
    "buy_price_source": "ct",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 74
+   "rank_by_price": 73
   },
   {
    "id": "p15-1",
@@ -6830,7 +6795,7 @@
    "buy_price_source": "ctz",
    "tier": "A: <50€",
    "last_updated": "2026-11-30T19:46:45+01:00",
-   "rank_by_price": 75
+   "rank_by_price": 74
   }
  ]
 }

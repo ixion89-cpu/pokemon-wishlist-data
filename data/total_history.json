@@ -49,10 +49,9 @@
    "date": "2026-11-26",
    "label": "carte aggiunte",
    "cards": [
-    "p15-3",
-    "p15-4"
+    "p15-3"
    ],
-   "count": 2
+   "count": 1
   }
  ],
  "card_first_price_day": {
@@ -74,8 +73,7 @@
   "p14-9": "2026-11-20",
   "p15-1": "2026-11-20",
   "p15-2": "2026-11-20",
-  "p15-3": "2026-11-26",
-  "p15-4": "2026-11-26"
+  "p15-3": "2026-11-26"
  },
  "days": [
   {
@@ -6182,36 +6180,36 @@
   },
   {
    "date": "2026-11-26",
-   "total_eur": 12425.86,
-   "cards_priced": 75,
-   "cards_ct": 75,
+   "total_eur": 10625.86,
+   "cards_priced": 74,
+   "cards_ct": 74,
    "cards_cm": 0,
    "cards_carry": 0,
    "source": "snapshot"
   },
   {
    "date": "2026-11-27",
-   "total_eur": 12356.9,
-   "cards_priced": 75,
-   "cards_ct": 75,
+   "total_eur": 10556.9,
+   "cards_priced": 74,
+   "cards_ct": 74,
    "cards_cm": 0,
    "cards_carry": 0,
    "source": "snapshot"
   },
   {
    "date": "2026-11-28",
-   "total_eur": 12272.99,
-   "cards_priced": 75,
-   "cards_ct": 75,
+   "total_eur": 10472.99,
+   "cards_priced": 74,
+   "cards_ct": 74,
    "cards_cm": 0,
    "cards_carry": 0,
    "source": "snapshot"
   },
   {
    "date": "2026-11-29",
-   "total_eur": 12272.99,
-   "cards_priced": 75,
-   "cards_ct": 75,
+   "total_eur": 10472.99,
+   "cards_priced": 74,
+   "cards_ct": 74,
    "cards_cm": 0,
    "cards_carry": 0,
    "source": "snapshot"
@@ -6227,6 +6225,15 @@
   },
   {
    "date": "2026-12-01",
+   "total_eur": 11091.98,
+   "cards_priced": 74,
+   "cards_ct": 74,
+   "cards_cm": 0,
+   "cards_carry": 0,
+   "source": "snapshot"
+  },
+  {
+   "date": "2026-12-02",
    "total_eur": 11091.98,
    "cards_priced": 74,
    "cards_ct": 74,

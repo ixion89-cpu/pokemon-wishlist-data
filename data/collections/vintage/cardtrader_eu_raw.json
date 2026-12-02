@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "listings": {
     "127519": [
       {
@@ -217,6 +217,16 @@
         "reverse": false
       },
       {
+        "price_eur": 449.64,
+        "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 453.27,
         "condition": "MP",
         "graded": false,
@@ -298,6 +308,16 @@
       },
       {
         "price_eur": 950.64,
+        "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 1175.64,
         "condition": "PL",
         "graded": false,
         "language": "it",
@@ -511,22 +531,22 @@
         "reverse": false
       },
       {
+        "price_eur": 550.56,
+        "condition": "NM",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": false,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 550.57,
         "condition": "NM",
         "graded": false,
         "language": "it",
         "qty": 1,
         "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 550.58,
-        "condition": "NM",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": false,
         "seller_country": "IT",
         "reverse": false
       },
@@ -827,7 +847,7 @@
         "reverse": false
       },
       {
-        "price_eur": 452.73,
+        "price_eur": 455.31,
         "condition": "MP",
         "graded": false,
         "language": "en",
@@ -847,85 +867,13 @@
         "reverse": false
       },
       {
-        "price_eur": 1142.13,
+        "price_eur": 1141.09,
         "condition": "SP",
         "graded": false,
         "language": "en",
         "qty": 1,
         "zero": true,
         "seller_country": "CH",
-        "reverse": false
-      }
-    ],
-    "113276": [
-      {
-        "price_eur": 184.93,
-        "condition": "PL",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 188.64,
-        "condition": "MP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 200.63,
-        "condition": "PL",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 200.64,
-        "condition": "MP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 230.64,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 320.64,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 321.26,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
         "reverse": false
       }
     ],
@@ -1173,7 +1121,7 @@
         "reverse": false
       },
       {
-        "price_eur": 280.63,
+        "price_eur": 266.63,
         "condition": "PL",
         "graded": false,
         "language": "it",
@@ -1205,6 +1153,16 @@
       {
         "price_eur": 300.64,
         "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 330.62,
+        "condition": "NM",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -1264,6 +1222,78 @@
       },
       {
         "price_eur": 450.63,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      }
+    ],
+    "113276": [
+      {
+        "price_eur": 184.93,
+        "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 188.64,
+        "condition": "MP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 200.63,
+        "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 200.64,
+        "condition": "MP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 230.64,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 320.64,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 321.26,
         "condition": "SP",
         "graded": false,
         "language": "it",
@@ -1345,16 +1375,6 @@
         "reverse": false
       },
       {
-        "price_eur": 111.25,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
         "price_eur": 111.26,
         "condition": "SP",
         "graded": false,
@@ -1367,6 +1387,16 @@
       {
         "price_eur": 120.54,
         "condition": "MP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 120.61,
+        "condition": "SP",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -1527,6 +1557,16 @@
         "reverse": false
       },
       {
+        "price_eur": 120.59,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 120.63,
         "condition": "SP",
         "graded": false,
@@ -1558,6 +1598,16 @@
       },
       {
         "price_eur": 199.64,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 200.58,
         "condition": "SP",
         "graded": false,
         "language": "it",
@@ -1813,7 +1863,7 @@
     ],
     "132188": [
       {
-        "price_eur": 74.12,
+        "price_eur": 74.31,
         "condition": "PO",
         "graded": false,
         "language": "en",
@@ -1853,7 +1903,7 @@
         "reverse": false
       },
       {
-        "price_eur": 107.09,
+        "price_eur": 107.7,
         "condition": "PL",
         "graded": false,
         "language": "en",
@@ -1883,7 +1933,7 @@
         "reverse": false
       },
       {
-        "price_eur": 160.25,
+        "price_eur": 161.15,
         "condition": "MP",
         "graded": false,
         "language": "en",
@@ -1903,7 +1953,7 @@
         "reverse": false
       },
       {
-        "price_eur": 171.66,
+        "price_eur": 172.0,
         "condition": "PL",
         "graded": false,
         "language": "en",
@@ -1913,7 +1963,7 @@
         "reverse": false
       },
       {
-        "price_eur": 183.94,
+        "price_eur": 184.99,
         "condition": "PL",
         "graded": false,
         "language": "en",
@@ -1923,17 +1973,7 @@
         "reverse": false
       },
       {
-        "price_eur": 226.53,
-        "condition": "SP",
-        "graded": false,
-        "language": "en",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "US",
-        "reverse": false
-      },
-      {
-        "price_eur": 236.0,
+        "price_eur": 236.25,
         "condition": "PL",
         "graded": false,
         "language": "en",
@@ -1943,7 +1983,7 @@
         "reverse": false
       },
       {
-        "price_eur": 260.36,
+        "price_eur": 262.39,
         "condition": "MP",
         "graded": false,
         "language": "en",
@@ -1953,7 +1993,7 @@
         "reverse": false
       },
       {
-        "price_eur": 273.7,
+        "price_eur": 274.87,
         "condition": "PO",
         "graded": false,
         "language": "en",
@@ -1963,7 +2003,7 @@
         "reverse": false
       },
       {
-        "price_eur": 278.32,
+        "price_eur": 279.05,
         "condition": "SP",
         "graded": false,
         "language": "en",
@@ -1973,7 +2013,7 @@
         "reverse": false
       },
       {
-        "price_eur": 283.39,
+        "price_eur": 283.45,
         "condition": "SP",
         "graded": false,
         "language": "en",
@@ -1983,7 +2023,7 @@
         "reverse": false
       },
       {
-        "price_eur": 294.27,
+        "price_eur": 295.05,
         "condition": "SP",
         "graded": false,
         "language": "en",
@@ -1993,7 +2033,7 @@
         "reverse": false
       },
       {
-        "price_eur": 343.9,
+        "price_eur": 345.34,
         "condition": "MP",
         "graded": false,
         "language": "en",
@@ -2003,7 +2043,7 @@
         "reverse": false
       },
       {
-        "price_eur": 346.9,
+        "price_eur": 349.58,
         "condition": "SP",
         "graded": false,
         "language": "en",
@@ -2013,7 +2053,7 @@
         "reverse": false
       },
       {
-        "price_eur": 348.35,
+        "price_eur": 350.33,
         "condition": "MP",
         "graded": false,
         "language": "en",
@@ -2023,7 +2063,7 @@
         "reverse": false
       },
       {
-        "price_eur": 350.42,
+        "price_eur": 353.28,
         "condition": "MP",
         "graded": false,
         "language": "en",
@@ -2033,7 +2073,7 @@
         "reverse": false
       },
       {
-        "price_eur": 353.59,
+        "price_eur": 354.04,
         "condition": "MP",
         "graded": false,
         "language": "en",
@@ -2043,7 +2083,7 @@
         "reverse": false
       },
       {
-        "price_eur": 377.05,
+        "price_eur": 379.21,
         "condition": "SP",
         "graded": false,
         "language": "en",
@@ -2053,7 +2093,7 @@
         "reverse": false
       },
       {
-        "price_eur": 391.8,
+        "price_eur": 394.03,
         "condition": "SP",
         "graded": false,
         "language": "en",
@@ -2063,7 +2103,7 @@
         "reverse": false
       },
       {
-        "price_eur": 394.01,
+        "price_eur": 395.52,
         "condition": "PL",
         "graded": false,
         "language": "en",
@@ -2073,7 +2113,7 @@
         "reverse": false
       },
       {
-        "price_eur": 424.22,
+        "price_eur": 424.64,
         "condition": "SP",
         "graded": false,
         "language": "en",
@@ -2083,7 +2123,7 @@
         "reverse": false
       },
       {
-        "price_eur": 433.03,
+        "price_eur": 434.69,
         "condition": "SP",
         "graded": false,
         "language": "en",
@@ -2093,7 +2133,7 @@
         "reverse": false
       },
       {
-        "price_eur": 446.4,
+        "price_eur": 448.2,
         "condition": "MP",
         "graded": false,
         "language": "en",
@@ -2103,7 +2143,7 @@
         "reverse": false
       },
       {
-        "price_eur": 457.27,
+        "price_eur": 457.4,
         "condition": "SP",
         "graded": false,
         "language": "en",
@@ -2113,7 +2153,7 @@
         "reverse": false
       },
       {
-        "price_eur": 503.03,
+        "price_eur": 503.56,
         "condition": "SP",
         "graded": false,
         "language": "en",
@@ -2124,6 +2164,16 @@
       }
     ],
     "113265": [
+      {
+        "price_eur": 45.44,
+        "condition": "PO",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
       {
         "price_eur": 45.49,
         "condition": "PL",
@@ -2327,16 +2377,6 @@
         "reverse": false
       },
       {
-        "price_eur": 150.6,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
         "price_eur": 150.61,
         "condition": "PL",
         "graded": false,
@@ -2379,17 +2419,7 @@
         "reverse": false
       },
       {
-        "price_eur": 65.63,
-        "condition": "PL",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 70.53,
+        "price_eur": 70.52,
         "condition": "PL",
         "graded": false,
         "language": "it",
@@ -2439,8 +2469,8 @@
         "reverse": false
       },
       {
-        "price_eur": 99.63,
-        "condition": "MP",
+        "price_eur": 99.64,
+        "condition": "SP",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -2449,8 +2479,8 @@
         "reverse": false
       },
       {
-        "price_eur": 99.64,
-        "condition": "SP",
+        "price_eur": 100.53,
+        "condition": "MP",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -2701,12 +2731,22 @@
         "reverse": false
       },
       {
-        "price_eur": 45.23,
+        "price_eur": 40.52,
         "condition": "SP",
         "graded": false,
         "language": "it",
         "qty": 1,
         "zero": false,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 44.63,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
         "seller_country": "IT",
         "reverse": false
       },
@@ -2727,26 +2767,6 @@
         "language": "it",
         "qty": 1,
         "zero": false,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 50.64,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": false,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 65.63,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
         "seller_country": "IT",
         "reverse": false
       },
@@ -2881,16 +2901,6 @@
         "reverse": false
       },
       {
-        "price_eur": 101.28,
-        "condition": "NM",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": false,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
         "price_eur": 133.23,
         "condition": "NM",
         "graded": false,
@@ -2953,7 +2963,7 @@
         "reverse": false
       },
       {
-        "price_eur": 24.38,
+        "price_eur": 24.37,
         "condition": "PL",
         "graded": false,
         "language": "it",
@@ -2963,7 +2973,7 @@
         "reverse": false
       },
       {
-        "price_eur": 25.39,
+        "price_eur": 24.38,
         "condition": "PL",
         "graded": false,
         "language": "it",
@@ -3014,6 +3024,16 @@
       },
       {
         "price_eur": 35.52,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 60.64,
         "condition": "SP",
         "graded": false,
         "language": "it",
@@ -3425,6 +3445,158 @@
         "reverse": true
       }
     ],
+    "131073": [
+      {
+        "price_eur": 14.2,
+        "condition": "PO",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 16.27,
+        "condition": "PO",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 18.54,
+        "condition": "PO",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 18.72,
+        "condition": "MP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 18.73,
+        "condition": "MP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 20.27,
+        "condition": "PO",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 25.39,
+        "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 25.41,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 26.59,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 27.3,
+        "condition": "MP",
+        "graded": false,
+        "language": "it",
+        "qty": 2,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 27.4,
+        "condition": "MP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": false,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 28.96,
+        "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 35.42,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 2,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 39.91,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 55.63,
+        "condition": "NM",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": false,
+        "seller_country": "IT",
+        "reverse": false
+      }
+    ],
     "121308": [
       {
         "price_eur": 29.18,
@@ -3507,8 +3679,8 @@
         "reverse": false
       },
       {
-        "price_eur": 49.64,
-        "condition": "SP",
+        "price_eur": 49.63,
+        "condition": "PO",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -3517,8 +3689,8 @@
         "reverse": false
       },
       {
-        "price_eur": 50.53,
-        "condition": "PO",
+        "price_eur": 49.64,
+        "condition": "SP",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -3669,6 +3841,16 @@
         "reverse": false
       },
       {
+        "price_eur": 18.27,
+        "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 19.27,
         "condition": "PL",
         "graded": false,
@@ -3741,16 +3923,6 @@
       {
         "price_eur": 24.4,
         "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 29.54,
-        "condition": "PL",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -4001,6 +4173,26 @@
         "reverse": false
       },
       {
+        "price_eur": 25.34,
+        "condition": "PO",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 25.34,
+        "condition": "MP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 25.35,
         "condition": "MP",
         "graded": false,
@@ -4011,37 +4203,7 @@
         "reverse": false
       },
       {
-        "price_eur": 25.36,
-        "condition": "MP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
         "price_eur": 25.38,
-        "condition": "PL",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 25.39,
-        "condition": "PO",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 25.39,
         "condition": "PL",
         "graded": false,
         "language": "it",
@@ -4096,6 +4258,16 @@
         "graded": false,
         "language": "it",
         "qty": 2,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 30.39,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
         "zero": true,
         "seller_country": "IT",
         "reverse": false
@@ -4271,6 +4443,16 @@
         "reverse": false
       },
       {
+        "price_eur": 45.17,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 45.54,
         "condition": "SP",
         "graded": false,
@@ -4321,7 +4503,7 @@
         "reverse": false
       },
       {
-        "price_eur": 49.63,
+        "price_eur": 49.99,
         "condition": "NM",
         "graded": false,
         "language": "it",
@@ -4397,16 +4579,6 @@
         "language": "it",
         "qty": 1,
         "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 50.64,
-        "condition": "NM",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": false,
         "seller_country": "IT",
         "reverse": false
       },
@@ -4531,6 +4703,16 @@
         "reverse": false
       },
       {
+        "price_eur": 70.64,
+        "condition": "NM",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": false,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 80.64,
         "condition": "MP",
         "graded": false,
@@ -4633,6 +4815,16 @@
         "reverse": false
       },
       {
+        "price_eur": 13.16,
+        "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 15.16,
         "condition": "PL",
         "graded": false,
@@ -4655,6 +4847,16 @@
       {
         "price_eur": 18.16,
         "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 19.26,
+        "condition": "SP",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -4763,16 +4965,6 @@
         "reverse": false
       },
       {
-        "price_eur": 20.52,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
         "price_eur": 20.53,
         "condition": "SP",
         "graded": false,
@@ -4803,7 +4995,27 @@
         "reverse": false
       },
       {
+        "price_eur": 24.39,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 4,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 25.4,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 25.85,
         "condition": "SP",
         "graded": false,
         "language": "it",
@@ -4818,16 +5030,6 @@
         "graded": false,
         "language": "it",
         "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 28.78,
-        "condition": "PO",
-        "graded": false,
-        "language": "it",
-        "qty": 3,
         "zero": true,
         "seller_country": "IT",
         "reverse": false
@@ -4853,17 +5055,7 @@
         "reverse": false
       },
       {
-        "price_eur": 30.79,
-        "condition": "PL",
-        "graded": false,
-        "language": "it",
-        "qty": 4,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 34.39,
+        "price_eur": 34.51,
         "condition": "NM",
         "graded": false,
         "language": "it",
@@ -4883,11 +5075,11 @@
         "reverse": false
       },
       {
-        "price_eur": 34.58,
-        "condition": "MP",
+        "price_eur": 34.52,
+        "condition": "NM",
         "graded": false,
         "language": "it",
-        "qty": 4,
+        "qty": 1,
         "zero": true,
         "seller_country": "IT",
         "reverse": false
@@ -4923,32 +5115,12 @@
         "reverse": false
       },
       {
-        "price_eur": 37.61,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 4,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
         "price_eur": 38.23,
         "condition": "NM",
         "graded": false,
         "language": "it",
         "qty": 1,
         "zero": false,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 38.36,
-        "condition": "NM",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
         "seller_country": "IT",
         "reverse": false
       },
@@ -5155,181 +5327,29 @@
         "reverse": false
       }
     ],
-    "131073": [
-      {
-        "price_eur": 14.2,
-        "condition": "PO",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 18.54,
-        "condition": "PO",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 18.72,
-        "condition": "MP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 18.73,
-        "condition": "MP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 20.27,
-        "condition": "PO",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 25.39,
-        "condition": "PL",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 25.67,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 26.19,
-        "condition": "PO",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 26.59,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 27.3,
-        "condition": "MP",
-        "graded": false,
-        "language": "it",
-        "qty": 2,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 27.4,
-        "condition": "MP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": false,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 28.96,
-        "condition": "PL",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 35.42,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 2,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 39.91,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 55.63,
-        "condition": "NM",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": false,
-        "seller_country": "IT",
-        "reverse": false
-      }
-    ],
     "129527": [
       {
+        "price_eur": 6.85,
+        "condition": "PO",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 6.85,
+        "condition": "PO",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 6.86,
-        "condition": "PO",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 6.87,
-        "condition": "PO",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 6.88,
         "condition": "PO",
         "graded": false,
         "language": "it",
@@ -5661,7 +5681,7 @@
         "reverse": false
       },
       {
-        "price_eur": 21.06,
+        "price_eur": 21.05,
         "condition": "SP",
         "graded": false,
         "language": "it",
@@ -5671,7 +5691,17 @@
         "reverse": false
       },
       {
-        "price_eur": 21.07,
+        "price_eur": 21.05,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 21.06,
         "condition": "SP",
         "graded": false,
         "language": "it",
@@ -5913,7 +5943,7 @@
         "reverse": false
       },
       {
-        "price_eur": 18.52,
+        "price_eur": 18.5,
         "condition": "SP",
         "graded": false,
         "language": "it",
@@ -5923,7 +5953,7 @@
         "reverse": false
       },
       {
-        "price_eur": 18.53,
+        "price_eur": 18.51,
         "condition": "SP",
         "graded": false,
         "language": "it",
@@ -5974,6 +6004,16 @@
       },
       {
         "price_eur": 20.27,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 20.27,
         "condition": "NM",
         "graded": false,
         "language": "it",
@@ -5995,6 +6035,16 @@
       {
         "price_eur": 20.52,
         "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 22.0,
+        "condition": "SP",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -6305,7 +6355,7 @@
         "reverse": false
       },
       {
-        "price_eur": 14.0,
+        "price_eur": 13.99,
         "condition": "MP",
         "graded": false,
         "language": "it",
@@ -6315,7 +6365,7 @@
         "reverse": false
       },
       {
-        "price_eur": 14.01,
+        "price_eur": 14.0,
         "condition": "MP",
         "graded": false,
         "language": "it",
@@ -6777,6 +6827,16 @@
         "reverse": false
       },
       {
+        "price_eur": 16.27,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 16.77,
         "condition": "SP",
         "graded": false,
@@ -6917,6 +6977,16 @@
         "reverse": false
       },
       {
+        "price_eur": 25.6,
+        "condition": "NM",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 25.61,
         "condition": "NM",
         "graded": false,
@@ -6999,6 +7069,16 @@
         "reverse": false
       },
       {
+        "price_eur": 11.21,
+        "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 11.31,
         "condition": "SP",
         "graded": false,
@@ -7059,7 +7139,7 @@
         "reverse": false
       },
       {
-        "price_eur": 12.15,
+        "price_eur": 12.31,
         "condition": "MP",
         "graded": false,
         "language": "it",
@@ -7109,8 +7189,8 @@
         "reverse": false
       },
       {
-        "price_eur": 28.15,
-        "condition": "PL",
+        "price_eur": 30.29,
+        "condition": "NM",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -7253,16 +7333,6 @@
       {
         "price_eur": 17.27,
         "condition": "PL",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
-        "price_eur": 18.15,
-        "condition": "SP",
         "graded": false,
         "language": "it",
         "qty": 1,
@@ -7446,6 +7516,16 @@
         "graded": false,
         "language": "it",
         "qty": 2,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 34.5,
+        "condition": "NM",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
         "zero": true,
         "seller_country": "IT",
         "reverse": false
@@ -7695,6 +7775,16 @@
         "reverse": false
       },
       {
+        "price_eur": 10.14,
+        "condition": "PL",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 10.15,
         "condition": "NM",
         "graded": false,
@@ -7785,21 +7875,21 @@
         "reverse": false
       },
       {
-        "price_eur": 12.81,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
-      },
-      {
         "price_eur": 12.86,
         "condition": "MP",
         "graded": false,
         "language": "it",
         "qty": 4,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
+        "price_eur": 13.11,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
         "zero": true,
         "seller_country": "IT",
         "reverse": false
@@ -7938,16 +8028,6 @@
     "121286": [
       {
         "price_eur": 7.1,
-        "condition": "NM",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": false,
-        "seller_country": "IT",
-        "reverse": true
-      },
-      {
-        "price_eur": 7.14,
         "condition": "NM",
         "graded": false,
         "language": "it",
@@ -8251,6 +8331,16 @@
         "reverse": false
       },
       {
+        "price_eur": 5.11,
+        "condition": "SP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 6.03,
         "condition": "NM",
         "graded": false,
@@ -8381,7 +8471,7 @@
         "reverse": false
       },
       {
-        "price_eur": 10.09,
+        "price_eur": 10.64,
         "condition": "SP",
         "graded": false,
         "language": "it",
@@ -8567,17 +8657,7 @@
         "condition": "NM",
         "graded": false,
         "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": true
-      },
-      {
-        "price_eur": 7.72,
-        "condition": "NM",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
+        "qty": 2,
         "zero": true,
         "seller_country": "IT",
         "reverse": true
@@ -8815,6 +8895,16 @@
         "reverse": false
       },
       {
+        "price_eur": 2.09,
+        "condition": "MP",
+        "graded": false,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "reverse": false
+      },
+      {
         "price_eur": 2.58,
         "condition": "MP",
         "graded": false,
@@ -8895,7 +8985,7 @@
         "reverse": false
       },
       {
-        "price_eur": 4.78,
+        "price_eur": 4.76,
         "condition": "MP",
         "graded": false,
         "language": "it",
@@ -8905,7 +8995,7 @@
         "reverse": true
       },
       {
-        "price_eur": 4.79,
+        "price_eur": 4.77,
         "condition": "MP",
         "graded": false,
         "language": "it",
@@ -9065,16 +9155,6 @@
         "reverse": true
       },
       {
-        "price_eur": 11.98,
-        "condition": "SP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": true
-      },
-      {
         "price_eur": 12.11,
         "condition": "SP",
         "graded": false,
@@ -9205,16 +9285,6 @@
         "zero": true,
         "seller_country": "IT",
         "reverse": true
-      },
-      {
-        "price_eur": 20.27,
-        "condition": "MP",
-        "graded": false,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "reverse": false
       },
       {
         "price_eur": 20.27,

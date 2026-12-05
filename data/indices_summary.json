@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:32:55+01:00",
+ "generated_at": "2026-12-05T17:24:15+01:00",
  "base": 100,
  "real_from": "2026-11-10",
  "note": "index_value_eur somma i prezzi unitari di tutte le carte dello snapshot, anche quelle segnate come acquistate. index_base100 è a base 100 e si concatena sul rendimento delle carte in comune, così un'aggiunta non crea un salto. volume è la somma dei total CT+CM italiani già noti; un dato mancante resta null. I rendimenti sono percentuali e sono null se manca il giorno esatto di confronto.",
@@ -30,7 +30,7 @@
   {
    "id": "wishlist-modern",
    "name": "Wishlist - modern",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "n_cards": 74,
    "n_priced": 74,
    "index_value_eur": 11045.82,
@@ -42,7 +42,7 @@
    "n_pop": 0,
    "returns_pct": {
     "1G": 0.0,
-    "7G": 4.625728,
+    "7G": 5.34105,
     "30G": null,
     "90G": null,
     "1Y": null,
@@ -53,7 +53,7 @@
   {
    "id": "wishlist-vintage",
    "name": "Wishlist - 1999/2019",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "n_cards": 43,
    "n_priced": 42,
    "index_value_eur": 8335.72,
@@ -65,7 +65,7 @@
    "n_pop": 0,
    "returns_pct": {
     "1G": 0.0,
-    "7G": -1.216339,
+    "7G": -1.205808,
     "30G": null,
     "90G": null,
     "1Y": null,
@@ -76,7 +76,7 @@
   {
    "id": "gold-modern",
    "name": "Wishlist - Gold",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "n_cards": 9,
    "n_priced": 9,
    "index_value_eur": 1274.04,
@@ -88,7 +88,7 @@
    "n_pop": 0,
    "returns_pct": {
     "1G": 0.0,
-    "7G": 1.84254,
+    "7G": -2.027069,
     "30G": null,
     "90G": null,
     "1Y": null,

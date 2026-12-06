@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-06",
   "listings": {
     "274416": [
       {
@@ -57,6 +57,19 @@
         "seller_country": "IT",
         "description": "[PSA 10.0]",
         "product_id": 456907670
+      },
+      {
+        "price_eur": 450.64,
+        "condition": "NM",
+        "graded": true,
+        "grader": "PSA",
+        "grade": 10,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "description": "PSA 10 - Join our discord! discord.gg/cardhub",
+        "product_id": 476559544
       },
       {
         "price_eur": 570.64,
@@ -124,6 +137,19 @@
         "seller_country": "IT",
         "description": "[PSA 10.0] PSA10 - 115100453 #PK0000014236",
         "product_id": 392377365
+      },
+      {
+        "price_eur": 300.64,
+        "condition": "NM",
+        "graded": true,
+        "grader": "PSA",
+        "grade": 10,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "description": "PSA 10 - Join our discord! discord.gg/cardhub",
+        "product_id": 476560087
       }
     ],
     "265293": [],

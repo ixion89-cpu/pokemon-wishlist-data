@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "listings": {
     "274416": [
       {
@@ -45,19 +45,6 @@
       }
     ],
     "258696": [
-      {
-        "price_eur": 450.63,
-        "condition": "NM",
-        "graded": true,
-        "grader": "PSA",
-        "grade": 10,
-        "language": "it",
-        "qty": 1,
-        "zero": true,
-        "seller_country": "IT",
-        "description": "[PSA 10.0]",
-        "product_id": 456907670
-      },
       {
         "price_eur": 450.64,
         "condition": "NM",
@@ -124,6 +111,19 @@
         "seller_country": "IT",
         "description": "PSA 10 - GEM MINT",
         "product_id": 407430918
+      },
+      {
+        "price_eur": 280.64,
+        "condition": "NM",
+        "graded": true,
+        "grader": "PSA",
+        "grade": 10,
+        "language": "it",
+        "qty": 1,
+        "zero": true,
+        "seller_country": "IT",
+        "description": "PSA10",
+        "product_id": 478798184
       },
       {
         "price_eur": 300.53,

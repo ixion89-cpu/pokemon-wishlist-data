@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:03:52+01:00",
+ "generated_at": "2026-12-15T06:42:52+01:00",
  "base": 100,
  "real_from": "2026-11-10",
  "note": "index_value_eur somma i prezzi unitari di tutte le carte dello snapshot, anche quelle segnate come acquistate. index_base100 è a base 100 e si concatena sul rendimento delle carte in comune, così un'aggiunta non crea un salto. volume è la somma dei total CT+CM italiani già noti; un dato mancante resta null. I rendimenti sono percentuali e sono null se manca il giorno esatto di confronto.",
@@ -7,24 +7,24 @@
   {
    "id": "my-collection",
    "name": "My Collection",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "n_cards": 213,
    "n_priced": 210,
-   "index_value_eur": 13242.13,
-   "index_base100": 96.233763,
-   "divisor": 137.60378465,
+   "index_value_eur": 13225.5,
+   "index_base100": 96.114758,
+   "divisor": 137.60113717,
    "volume": null,
-   "ct_it": 12303.0,
+   "ct_it": 12415.0,
    "cm_it": null,
    "n_pop": 200,
    "returns_pct": {
-    "1G": -0.171404,
-    "7G": null,
+    "1G": -0.123662,
+    "7G": -0.986404,
     "30G": null,
     "90G": null,
     "1Y": null,
     "YTD": null,
-    "inception": -3.766237
+    "inception": -3.885242
    }
   },
   {
@@ -33,21 +33,21 @@
    "date": "2026-12-15",
    "n_cards": 74,
    "n_priced": 74,
-   "index_value_eur": 10422.18,
-   "index_base100": 94.898488,
-   "divisor": 109.82451059,
+   "index_value_eur": 10426.11,
+   "index_base100": 94.934272,
+   "divisor": 109.824511,
    "volume": null,
-   "ct_it": null,
+   "ct_it": 2868.0,
    "cm_it": null,
-   "n_pop": 0,
+   "n_pop": 73,
    "returns_pct": {
-    "1G": 0.0,
-    "7G": -2.366235,
-    "30G": -3.751184,
+    "1G": 0.037708,
+    "7G": -2.329419,
+    "30G": -3.714891,
     "90G": null,
     "1Y": null,
     "YTD": null,
-    "inception": -5.101512
+    "inception": -5.065728
    }
   },
   {
@@ -55,22 +55,22 @@
    "name": "Wishlist - 1999/2019",
    "date": "2026-12-15",
    "n_cards": 43,
-   "n_priced": 42,
-   "index_value_eur": 8906.69,
-   "index_base100": 101.482657,
-   "divisor": 87.76563664,
+   "n_priced": 43,
+   "index_value_eur": 8893.53,
+   "index_base100": 101.274608,
+   "divisor": 87.81599036,
    "volume": null,
-   "ct_it": null,
+   "ct_it": 1114.0,
    "cm_it": null,
-   "n_pop": 0,
+   "n_pop": 40,
    "returns_pct": {
-    "1G": 0.0,
-    "7G": 5.630096,
-    "30G": 3.889481,
+    "1G": -0.205009,
+    "7G": 5.413544,
+    "30G": 3.676498,
     "90G": null,
     "1Y": null,
     "YTD": null,
-    "inception": 1.482657
+    "inception": 1.274608
    }
   },
   {
@@ -79,21 +79,21 @@
    "date": "2026-12-15",
    "n_cards": 9,
    "n_priced": 9,
-   "index_value_eur": 1183.36,
-   "index_base100": 87.310931,
-   "divisor": 13.55340032,
+   "index_value_eur": 1184.02,
+   "index_base100": 87.359627,
+   "divisor": 13.55340036,
    "volume": null,
-   "ct_it": null,
+   "ct_it": 365.0,
    "cm_it": null,
-   "n_pop": 0,
+   "n_pop": 9,
    "returns_pct": {
-    "1G": 0.0,
-    "7G": -1.513878,
-    "30G": -11.780407,
+    "1G": 0.055773,
+    "7G": -1.45895,
+    "30G": -11.731204,
     "90G": null,
     "1Y": null,
     "YTD": null,
-    "inception": -12.689069
+    "inception": -12.640373
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:44:53+01:00",
+ "generated_at": "2026-12-17T06:47:58+01:00",
  "definition": "ct_it = copie CardTrader lingua target NM non gradate; ct_it_all = tutte le condizioni; cm_it = copie Cardmarket lingua target, tutte le condizioni (TCGNotify); total = ct_it + cm_it; total_all = ct_it_all + cm_it. Nessuna interpolazione.",
  "cards": {
   "g1-1": {
@@ -10,10 +10,10 @@
    "pop_change_30d_pct": -4.8,
    "pop_base_date": "2026-10-18",
    "pop_base_total": 104,
-   "ct_latest": 38,
-   "ct_latest_date": "2026-12-16",
-   "ct_change_30d_pct": 22.6,
-   "ct_base_date": "2026-11-16"
+   "ct_latest": 39,
+   "ct_latest_date": "2026-12-17",
+   "ct_change_30d_pct": 25.8,
+   "ct_base_date": "2026-11-17"
   },
   "g1-2": {
    "pop_total_now": 86,
@@ -24,9 +24,9 @@
    "pop_base_date": "2026-10-17",
    "pop_base_total": 89,
    "ct_latest": 30,
-   "ct_latest_date": "2026-12-16",
-   "ct_change_30d_pct": 3.4,
-   "ct_base_date": "2026-11-16"
+   "ct_latest_date": "2026-12-17",
+   "ct_change_30d_pct": 7.1,
+   "ct_base_date": "2026-11-17"
   },
   "g1-3": {
    "pop_total_now": 139,
@@ -36,10 +36,10 @@
    "pop_change_30d_pct": 5.3,
    "pop_base_date": "2026-10-18",
    "pop_base_total": 132,
-   "ct_latest": 47,
-   "ct_latest_date": "2026-12-16",
-   "ct_change_30d_pct": 6.8,
-   "ct_base_date": "2026-11-16"
+   "ct_latest": 44,
+   "ct_latest_date": "2026-12-17",
+   "ct_change_30d_pct": 0.0,
+   "ct_base_date": "2026-11-17"
   },
   "g1-4": {
    "pop_total_now": 105,
@@ -50,9 +50,9 @@
    "pop_base_date": "2026-10-18",
    "pop_base_total": 98,
    "ct_latest": 38,
-   "ct_latest_date": "2026-12-16",
-   "ct_change_30d_pct": 2.7,
-   "ct_base_date": "2026-11-16"
+   "ct_latest_date": "2026-12-17",
+   "ct_change_30d_pct": 8.6,
+   "ct_base_date": "2026-11-17"
   },
   "g1-5": {
    "pop_total_now": 134,
@@ -62,10 +62,10 @@
    "pop_change_30d_pct": 16.5,
    "pop_base_date": "2026-10-18",
    "pop_base_total": 115,
-   "ct_latest": 49,
-   "ct_latest_date": "2026-12-16",
-   "ct_change_30d_pct": 0.0,
-   "ct_base_date": "2026-11-16"
+   "ct_latest": 48,
+   "ct_latest_date": "2026-12-17",
+   "ct_change_30d_pct": -4.0,
+   "ct_base_date": "2026-11-17"
   },
   "g1-6": {
    "pop_total_now": 77,
@@ -76,9 +76,9 @@
    "pop_base_date": "2026-10-18",
    "pop_base_total": 76,
    "ct_latest": 29,
-   "ct_latest_date": "2026-12-16",
-   "ct_change_30d_pct": -3.3,
-   "ct_base_date": "2026-11-16"
+   "ct_latest_date": "2026-12-17",
+   "ct_change_30d_pct": -6.5,
+   "ct_base_date": "2026-11-17"
   },
   "g1-7": {
    "pop_total_now": 130,
@@ -89,9 +89,9 @@
    "pop_base_date": "2026-10-17",
    "pop_base_total": 104,
    "ct_latest": 46,
-   "ct_latest_date": "2026-12-16",
-   "ct_change_30d_pct": -13.2,
-   "ct_base_date": "2026-11-16"
+   "ct_latest_date": "2026-12-17",
+   "ct_change_30d_pct": -14.8,
+   "ct_base_date": "2026-11-17"
   },
   "g1-8": {
    "pop_total_now": 89,
@@ -102,9 +102,9 @@
    "pop_base_date": "2026-10-17",
    "pop_base_total": 84,
    "ct_latest": 33,
-   "ct_latest_date": "2026-12-16",
-   "ct_change_30d_pct": 13.8,
-   "ct_base_date": "2026-11-16"
+   "ct_latest_date": "2026-12-17",
+   "ct_change_30d_pct": 10.0,
+   "ct_base_date": "2026-11-17"
   },
   "g1-9": {
    "pop_total_now": 59,
@@ -114,10 +114,10 @@
    "pop_change_30d_pct": null,
    "pop_base_date": null,
    "pop_base_total": null,
-   "ct_latest": 45,
-   "ct_latest_date": "2026-12-16",
-   "ct_change_30d_pct": 114.3,
-   "ct_base_date": "2026-11-16"
+   "ct_latest": 48,
+   "ct_latest_date": "2026-12-17",
+   "ct_change_30d_pct": 128.6,
+   "ct_base_date": "2026-11-17"
   }
  }
 }

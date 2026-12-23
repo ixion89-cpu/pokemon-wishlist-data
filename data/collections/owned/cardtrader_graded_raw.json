@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "listings": {
     "274416": [
       {
@@ -14,9 +14,36 @@
         "seller_country": "IT",
         "description": "[PSA 10.0 Gem-Mint] PSA 10",
         "product_id": 468081758
+      },
+      {
+        "price_eur": 1700.64,
+        "condition": "NM",
+        "graded": true,
+        "grader": "PSA",
+        "grade": 10,
+        "language": "it",
+        "qty": 1,
+        "zero": false,
+        "seller_country": "IT",
+        "description": "Psa 10 ita",
+        "product_id": 442353130
       }
     ],
-    "316797": [],
+    "316797": [
+      {
+        "price_eur": 599.64,
+        "condition": "NM",
+        "graded": true,
+        "grader": "PSA",
+        "grade": 10,
+        "language": "it",
+        "qty": 1,
+        "zero": false,
+        "seller_country": "IT",
+        "description": "GRAAD 9,5 MT+, possible PSA 10",
+        "product_id": 367431578
+      }
+    ],
     "258696": [
       {
         "price_eur": 450.63,

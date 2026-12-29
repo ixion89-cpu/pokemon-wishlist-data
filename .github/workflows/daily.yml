@@ -16,8 +16,8 @@ jobs:
       - run: |
           git config user.name "wishlist-bot"
           git config user.email "wishlist-bot@users.noreply.github.com"
-          python3 scripts/update_prices.py
-          python3 scripts/update_prices.py --collection vintage
+          python3 scripts/update_prices.py --eu-only
+          python3 scripts/update_prices.py --collection vintage --eu-only
           python3 scripts/update_prices.py --collection gold --eu-only
           python3 scripts/update_index.py
           git add data

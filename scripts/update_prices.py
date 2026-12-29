@@ -288,6 +288,34 @@ def listing_graded(row):
     return value is True or str(value).lower() == "true"
 
 
+def eu_usable(rows, card):
+    """Annunci EU della carta: lingua, reverse, non gradati, condizione nota, senza segnaposto."""
+    if not isinstance(rows, list):
+        return None
+    filtered = []
+    for row in rows:
+        if not isinstance(row, dict) or not eu_row_ok(row, card) or listing_graded(row):
+            continue
+        if listing_condition(row) is None or not isinstance(row.get("price_eur"), (int, float)):
+            continue
+        filtered.append(row)
+    return drop_absurd(filtered)
+
+
+def fallback_price(usable):
+    """Se non c'è Near Mint: SP, poi MP, poi PL, poi PO. Ritorna prezzo, fonte e condizione."""
+    if not usable:
+        return None, None, None
+    for cond in ("SP", "MP", "PL", "PO"):
+        pool = [row for row in usable if listing_condition(row) == cond]
+        if not pool:
+            continue
+        best = min(pool, key=lambda row: float(row["price_eur"]))
+        source = "ctz" if best.get("zero") else "ct"
+        return round(float(best["price_eur"]), 2), source, cond
+    return None, None, None
+
+
 def drop_absurd(rows):
     """Toglie i segnaposto: più di 10 volte il prezzo tenuto precedente, o almeno 10.000 € se ne esiste uno più basso."""
     priced = [row for row in rows if isinstance(row.get("price_eur"), (int, float)) and row["price_eur"] > 0]
@@ -426,7 +454,10 @@ def main():
                 rec["price_final_source"] = None
                 rec["buy_price_eur"] = None
                 rec["buy_price_source"] = None
+                rec["price_condition"] = None
                 rec["tier"] = tier(None)
+            elif not rec.get("price_condition"):
+                rec["price_condition"] = "NM"
             rec["last_updated"] = stamp
             out.append(rec)
             print(f'{c["id"]:6} {c["name"][:32]:32} {rec.get("price_final_eur")} {rec.get("price_final_source") or "-"} (senza blueprint)', flush=True)
@@ -434,6 +465,7 @@ def main():
         bid, lang = c["cardtrader_blueprint_id"], c.get("target_language", "it")
         reverse = c.get("pokemon_reverse") is True
         bp = None
+        usable = None
         try:
             # CardTrader include nel JSON solo chi spedisce nel paese del client,
             # più i venditori Zero. Da un IP fuori dall'Italia le copie ITA non-Zero
@@ -457,10 +489,10 @@ def main():
             rec["price_avg_eur"] = astats["avg"]
             rec["listings_nm"] = astats["n"]
             rec["qty_nm"] = astats["qty"]
-            eu_rows = eu_map.get(str(bid))
-            if isinstance(eu_rows, list) and eu_rows:
-                eu_rows = [row for row in eu_rows if eu_row_ok(row, rec)]
-                zstats, cstats, astats = eu_groups(eu_rows)
+            usable = eu_usable(eu_map.get(str(bid)), rec)
+            if usable:
+                nm_rows = [row for row in usable if listing_condition(row) == "NM"]
+                zstats, cstats, astats = eu_groups(nm_rows)
                 zprices = [zstats["min"]] if zstats["min"] is not None else []
                 prices = sorted(p for p in (zstats["min"], cstats["min"]) if p is not None)
                 rec["price_ctz_eur"] = zstats["min"]
@@ -550,7 +582,7 @@ def main():
                          "price_ct_eur", "listings_ct", "qty_ct",
                          "price_avg_eur", "listings_nm", "qty_nm",
                          "price_cm_eur", "price_cm_avg_eur", "copies_cm", "price_cm_date",
-                         "price_final_eur", "price_final_source")})
+                         "price_final_eur", "price_final_source", "price_condition")})
             rec["fetch_error"] = str(e)[:200]
         rec["release_year"] = release_year_for(c, bp, set_years)
         cm = cardmarket.get(c["id"]) if isinstance(cardmarket.get(c["id"]), dict) else {}
@@ -561,6 +593,10 @@ def main():
         price, source = choose_final(rec.get("price_ctz_eur"), rec.get("price_ct_eur"), rec.get("price_cm_eur"))
         if is_manual_price(c) and price is None:
             price, source = c.get("price_final_eur"), c.get("price_final_source")
+        condition = "NM" if price is not None else None
+        if price is None:
+            price, source, condition = fallback_price(usable)
+        rec["price_condition"] = condition
         rec["price_final_eur"] = price
         rec["price_final_source"] = source
         rec["buy_price_eur"] = price

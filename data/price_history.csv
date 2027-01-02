@@ -10425,8 +10425,8 @@ date,card_id,blueprint_id,name,set_code,number,price_eur,language,condition,list
 2027-01-02,p5-7,316783,Flareon ex,PRE,146,81.16,it_zero,NM,26,cardtrader_zero_listings_min,daily_snapshot,81.16,80.64,132.12
 2027-01-02,p5-8,316812,Eevee ex,PRE,167,59.39,it,NM,35,cardtrader_listings_min,daily_snapshot,59.39,64.64,84.38
 2027-01-02,p5-8,316812,Eevee ex,PRE,167,59.39,it_zero,NM,31,cardtrader_zero_listings_min,daily_snapshot,59.39,64.64,84.38
-2027-01-02,p5-9,265325,Altaria ex,PAR,253,46.63,it,NM,29,cardtrader_listings_min,daily_snapshot,46.63,50,68.23
-2027-01-02,p5-9,265325,Altaria ex,PAR,253,46.63,it_zero,NM,21,cardtrader_zero_listings_min,daily_snapshot,46.63,50,68.23
+2027-01-02,p5-9,265325,Altaria ex,PAR,253,46.63,it,NM,29,cardtrader_listings_min,daily_snapshot,46.63,50.0,68.23
+2027-01-02,p5-9,265325,Altaria ex,PAR,253,46.63,it_zero,NM,21,cardtrader_zero_listings_min,daily_snapshot,46.63,50.0,68.23
 2027-01-02,p6-1,261380,Zapdos ex,MEW,202,82.63,it,NM,17,cardtrader_listings_min,daily_snapshot,82.63,85.04,109.58
 2027-01-02,p6-1,261380,Zapdos ex,MEW,202,82.63,it_zero,NM,11,cardtrader_zero_listings_min,daily_snapshot,82.63,85.04,109.58
 2027-01-02,p6-2,261321,Pikachu,MEW,173,50.51,it,NM,26,cardtrader_listings_min,daily_snapshot,50.51,60.64,141.57
@@ -10449,14 +10449,14 @@ date,card_id,blueprint_id,name,set_code,number,price_eur,language,condition,list
 2027-01-02,p7-1,221482,Aerodactyl V,LORG,180,134.5,it_zero,NM,9,cardtrader_zero_listings_min,daily_snapshot,134.5,140.63,199.66
 2027-01-02,p7-2,359488,Mega Gengar ex,ASC,284,338.64,it,NM,47,cardtrader_listings_min,daily_snapshot,338.64,310.64,450.63
 2027-01-02,p7-2,359488,Mega Gengar ex,ASC,284,338.64,it_zero,NM,35,cardtrader_zero_listings_min,daily_snapshot,338.64,310.64,450.63
-2027-01-02,p7-3,370918,Lillie's Clefairy ex,ASC,280,35,it,NM,40,cardtrader_listings_min,daily_snapshot,46.58,35,54.71
-2027-01-02,p7-3,370918,Lillie's Clefairy ex,ASC,280,46.58,it_zero,NM,30,cardtrader_zero_listings_min,daily_snapshot,46.58,35,54.71
+2027-01-02,p7-3,370918,Lillie's Clefairy ex,ASC,280,35.0,it,NM,40,cardtrader_listings_min,daily_snapshot,46.58,35.0,54.71
+2027-01-02,p7-3,370918,Lillie's Clefairy ex,ASC,280,46.58,it_zero,NM,30,cardtrader_zero_listings_min,daily_snapshot,46.58,35.0,54.71
 2027-01-02,p7-4,418446,Mega Rayquaza ex,DLR,138,285.66,it,NM,16,cardtrader_listings_min,daily_snapshot,285.66,300.26,323.91
 2027-01-02,p7-4,418446,Mega Rayquaza ex,DLR,138,285.66,it_zero,NM,13,cardtrader_zero_listings_min,daily_snapshot,285.66,300.26,323.91
 2027-01-02,p7-5,421153,Raikou ex,DLR,136,78.34,it,NM,8,cardtrader_listings_min,daily_snapshot,78.34,90.64,84.57
 2027-01-02,p7-5,421153,Raikou ex,DLR,136,78.34,it_zero,NM,7,cardtrader_zero_listings_min,daily_snapshot,78.34,90.64,84.57
-2027-01-02,p7-6,421131,Eevee,DLR,114,9,it,NM,28,cardtrader_listings_min,daily_snapshot,12.55,9,15.91
-2027-01-02,p7-6,421131,Eevee,DLR,114,12.55,it_zero,NM,17,cardtrader_zero_listings_min,daily_snapshot,12.55,9,15.91
+2027-01-02,p7-6,421131,Eevee,DLR,114,9.0,it,NM,28,cardtrader_listings_min,daily_snapshot,12.55,9.0,15.91
+2027-01-02,p7-6,421131,Eevee,DLR,114,12.55,it_zero,NM,17,cardtrader_zero_listings_min,daily_snapshot,12.55,9.0,15.91
 2027-01-02,p7-7,370931,Mega Charizard Y ex,ASC,294,235.27,it,NM,30,cardtrader_listings_min,daily_snapshot,235.27,263.64,301.28
 2027-01-02,p7-7,370931,Mega Charizard Y ex,ASC,294,235.27,it_zero,NM,21,cardtrader_zero_listings_min,daily_snapshot,235.27,263.64,301.28
 2027-01-02,p7-8,370932,Mega Dragonite ex,ASC,295,90.35,it,NM,38,cardtrader_listings_min,daily_snapshot,90.35,93.34,136.94
